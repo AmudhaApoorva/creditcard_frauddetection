@@ -48,6 +48,8 @@ SMOTE generates **synthetic fraud samples** by creating new data points based on
 * Improve recall for fraudulent transactions
 
 By using SMOTE, the model learns better patterns of fraudulent behavior and performs more effectively in fraud detection.
+#Frontend
+used streamlit for frontend
 
 
 
